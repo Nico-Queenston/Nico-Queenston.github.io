@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+:root {
+  --colour-bgd-1: #ffaaff;
+  --colour-bgd-2: #ff00ff;
+  --colour-bgd-3: #ee00ee;
+  --colour-txt-1: #000000;
+  --colour-txt-2: #0000ff;
+  --colour-txt-3: #000099;
+  --height-toppane: 20px ;
+  --widdth: 800px ;
+  background-color: #ffccff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Courier New", monospace;
+}
+body {
+  background-color: var(--colour-bgd-1);
+  font-size: 16px;
+  color: var(--colour-txt-1);
+  line-height: 1em;
+  width: var(--widdth);
+}
+h1,h2,h3{
+  color: var(--colour-txt-2);
+}
+a{
+  text-decoration-line: none;
+  color: var(--colour-txt-3);
+}
+a:hover{
+  color: var(--colour-txt-2);
+}
+.toppane{
+  position: fixed;
+  top: 0px;
+  width: var(--widdth);
+  height: var(--height-toppane);
+  background-color: var(--colour-bgd-2);
+  line-height: 1em;
+  a{
+    background-color: var(--colour-bgd-3);
+    color: var(--colour-txt-2);
+    margin-right: 10px;
+  }
+  a:hover{
+    color: var(--colour-txt-1);
+  }
+}
+  .bottompane{
+  width: var(--widdth);
+  background-color: var(--colour-bgd-2);
+  color: var(--colour-txt-2);
+  margin-right: 10px;
+  text-align: center;
+  padding-top: 20px;
+  a{color: var(--colour-txt-2);}
+}
+</style>
+</head>
+<body>
+<div class="toppane">
+<a href="page0">Main page [DOT] php</a>
+<a href="page1">Electrolysissy Molecules</a>
+<a href="page2">Atom Do What?</a>
+<a href="page3">PWRs go boom (not)</a>
+<a href="page4">Ur city goes pink</a>
+</div>
+<br> <!-- this is important for not having body inside the top pane -->
+
+
+
+
+
+<div class="bottompane">
+website written, directed, and peer-reviewed by Me<br>
+<script>
+document.write("<a href=\"https://wikipedia.de\">Thank u for visiting my website :3</a>");
+//extremely base html ^^^^^^^     *dabs*
+</script>
+</div>
+</body>
+</html>

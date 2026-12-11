@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+:root {
+  --colour-bgd-1: #ffaaff;
+  --colour-bgd-2: #ff00ff;
+  --colour-bgd-3: #ee00ee;
+  --colour-txt-1: #000000;
+  --colour-txt-2: #0000ff;
+  --colour-txt-3: #000099;
+  --height-toppane: 20px ;
+  --widdth: 800px ;
+  background-color: #ffccff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Courier New", monospace;
+}
+body {
+  background-color: var(--colour-bgd-1);
+  font-size: 16px;
+  color: var(--colour-txt-1);
+  line-height: 1em;
+  width: var(--widdth);
+}
+h1,h2,h3{
+  color: var(--colour-txt-2);
+}
+a{
+  text-decoration-line: none;
+  color: var(--colour-txt-3);
+}
+a:hover{
+  color: var(--colour-txt-2);
+}
+.toppane{
+  position: fixed;
+  top: 0px;
+  width: var(--widdth);
+  height: var(--height-toppane);
+  background-color: var(--colour-bgd-2);
+  line-height: 1em;
+  a{
+    background-color: var(--colour-bgd-3);
+    color: var(--colour-txt-2);
+    margin-right: 10px;
+  }
+  a:hover{
+    color: var(--colour-txt-1);
+  }
+}
+.bottompane{
+  width: var(--widdth);
+  background-color: var(--colour-bgd-2);
+  color: var(--colour-txt-2);
+  margin-right: 10px;
+  text-align: center;
+  padding-top: 20px;
+  a{color: var(--colour-txt-2);}
+}
+
+table, th, td {
+  empty-cells: hide;
+  border: 1px solid var(--colour-bgd-2);
+}
+.table_with_no_chairs{
+  border: 1px solid var(--colour-bgd-2);
+  overflow-x: auto;
+}
+</style>
+</head>
+<body>
+<div class="toppane">
+<a href="page0">Main page [DOT] php</a>
+<a href="page2">Atom Do What?</a>
+<a href="page3">PWRs go boom (not)</a>
+<a href="page4">Ur city goes pink</a>
+</div>
+<br> <!-- this is important for not having body inside the top pane -->
+
+<h3>splitting water</h3>
+
+<p>Water molecules are silly things. Sometimes oxygens' and hydrogens' relationships break up leaving lonely H&#x207A ions. Electrolysis of water is the extration of these cations, as well as the Hydroxide anions by making an electric cell.</p>
+
+<p>There naturally exsist H&#x2083O&#x207A cations ( generally referred to as H&#x207A ) and OH&#8315 anions in water. If there is a positively charged annode and a negatively charged cathode in the water then the H&#8314 cations and OH&#8315 anions will be attracted to the cathode and the annode respectively as they carry charge between the electrode. when the ions reach their respective electrodes, they will lose their charge and turn into gas.</p>
+
+<p>at the cathode each two H&#x2083O&#x207A cations gain two electrons and are oxidised to form diatomic hydrogen gas. the Hydrogen is then capable of doing things that hydrogen can. why? because it is hydrogen</p>
+
+<p>at the other electrode - the anode - each two OH&#8315 anions lose two electrons between them and are reduced to form water and oxygen gas.</p>l
+
+<p>Adding an electrolyte to the water increases electrical conductivity. this means that more charge can be transferred. So long as it is no less reactive then the H&#x207A cations and OH&#8315 in the water, it will improve production of Hydrogen and Oxygen. In fact, when there is no electrolyte Hydrolysis is not possible except with extremely small distance between the electrode</p>
+
+
+<h3>other ways of making hydrogen</h3>
+<p>there also exsist other ways of making hydrogen:<br>generally each is assigned a colour. Electrolysis is represented by multiple colours as there are various ways to source the electrical energy for it.</p>
+<p>the below table gives a summary of various ways to get hydrogen gas.</p>
+
+<div class="table_with_no_chairs">
+<table>
+  <tr>
+    <th>Colour</th>
+    <th>What is?</th>
+    <th>How is?</th>
+  </tr>
+  <tr>
+    <td style="background-color:white;">White</th>
+    <td>Naturally Occuring Deposits</td>
+    <td>Natural is <em>always</em> healthy</td>
+  </tr>
+  <tr>
+    <td style="background-color:gray;">Grey</th>
+    <td>Steam Reforming<br> of CH&#8324;</td>
+    <td>Methane can be split with water into Hydrogen and Carbon Dioxide</td>
+  </tr>
+  <tr>
+    <td style="background-color:black;">black</th>
+    <td>Coal Gasification</td>
+    <td>Produces Carbon Doxide as well as Hydrogen as a Byproduct</td>
+  </tr>
+  <tr>
+    <td style="background-color:brown;">brown</th>
+    <td>Coal Gasification</td>
+    <td>The above but with shittier coal!</td>
+  </tr>
+  <tr>
+    <td style="background-color:var(--colour-bgd-2);;">Pink</th>
+    <td>Electrolysis;<br> Nuclear Power</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="background-color:blue;">Blue</th>
+    <td>Steam Reforming<br>w/ Carbon Capture</td>
+    <td>By using carbon cature we pollute the ground instead of the earth!</td>
+  </tr>
+  <tr>
+    <td style="background-color:turquoise;">Turquoise</th>
+    <td>Methane Pyrolysis</td>
+    <td>Methane can be split with Heat into Hydrogen and Oxygen</td>
+  </tr>
+  <tr>
+    <td style="background-color:chartreuse;">Green</th> <!-- I LIED it's Chartreuse! <-->
+    <td>Electrolysis;<br> Other renewables</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="background-color:yellow;">Yellow</th>
+    <td>Electrolysis;<br> Solar power</td>
+    <td></td>
+  </tr>
+</table>
+</div>
+
+<p>currently the majority of hydrogen produced is gray. <br> that is a very mundane colour, isn't it?</p>
+
+
+
+
+
+<div class="bottompane">
+website written, directed, and peer-reviewed by Me<br>
+<script>
+document.write("<a href=\"https://wikipedia.de\">Thank u for visiting my website :3</a>");
+//extremely base html ^^^^^^^     *dabs*
+</script>
+</div>
+</body>
+</html>

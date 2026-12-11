@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+:root {
+  --colour-bgd-1: #ffaaff;
+  --colour-bgd-2: #ff00ff;
+  --colour-bgd-3: #ee00ee;
+  --colour-txt-1: #000000;
+  --colour-txt-2: #0000ff;
+  --colour-txt-3: #000099;
+  --height-toppane: 20px ;
+  --widdth: 800px ;
+  background-color: #ffccff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Courier New", monospace;
+}
+body {
+  background-color: var(--colour-bgd-1);
+  font-size: 16px;
+  color: var(--colour-txt-1);
+  line-height: 1em;
+  width: var(--widdth);
+}
+h1,h2,h3{
+  color: var(--colour-txt-2);
+}
+a{
+  text-decoration-line: none;
+  color: var(--colour-txt-3);
+}
+a:hover{
+  color: var(--colour-txt-2);
+}
+.toppane{
+  position: fixed;
+  top: 0px;
+  width: var(--widdth);
+  height: var(--height-toppane);
+  background-color: var(--colour-bgd-2);
+  line-height: 1em;
+  a{
+    background-color: var(--colour-bgd-3);
+    color: var(--colour-txt-2);
+    margin-right: 10px;
+  }
+  a:hover{
+    color: var(--colour-txt-1);
+  }
+}
+  .bottompane{
+  width: var(--widdth);
+  background-color: var(--colour-bgd-2);
+  color: var(--colour-txt-2);
+  margin-right: 10px;
+  text-align: center;
+  padding-top: 20px;
+  a{color: var(--colour-txt-2);}
+}
+</style>
+</head>
+<body>
+<div class="toppane">
+<a href="page0">Main page [DOT] php</a>
+<a href="page1">Electrolysissy Water</a>
+<a href="page3">PWRs go boom (not)</a>
+<a href="page4">Ur city goes pink</a>
+</div>
+<br> <!-- this is important for not having body inside the top pane -->
+
+<h3>Atoms sometimes don't like to be atoms; hence they can explode</h3>
+<p>We, as a species, have harnesed this fact to make Big Boom. We have also harnesed to pruduce clean, reliable energy. Both rely on a chain reaction involving large nuclei (the centres of atoms) being hit with a neutron, prompting it to split into two smaller nuclei of smaller size and potentially further nuetrons. the nuetrons released by a nuclear fission can go on to cause other fissions, continuing the reaction. if this process is sustained it is known as nuclear fission.</p>
+<p>This reaction in generates a heat, as energy in the nuclei is decreased. the nuclear energy released from fuel in nuclear power is massive when compared to that of the same amount of coal being burnt</p>
+<p>there is a limited number of isotopes ( types of atom with a distinct number of proton and neutrons in their nucleus ) which can be used in fission. they are known as being "fissile". the most common in nuclear power by far is Uranium-235, which makes up 0.71% of natural Uranium.</p>
+<p>Unfortunatly, if i were to leave a pile of Uranium in my basement, it would not self-sustain nuclear fission. The neutrons are travelling too fast to cause the uranium they collide into to fission. <em>WHY?<em> idk. But to decrease the velocity of the neutrons we use a <i>moderator</i> such as water or graphite. water is used in almost all nuclear power plants, as it also functions as the coolant</p>
+<div class="bottompane">
+website written, directed, and peer-reviewed by Me<br>
+<script>
+document.write("<a href=\"https://wikipedia.de\">Thank u for visiting my website :3</a>");
+//extremely base html ^^^^^^^     *dabs*
+</script>
+</div>
+</body>
+</html>

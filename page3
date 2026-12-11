@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+:root {
+  --colour-bgd-1: #ffaaff;
+  --colour-bgd-2: #ff00ff;
+  --colour-bgd-3: #ee00ee;
+  --colour-txt-1: #000000;
+  --colour-txt-2: #0000ff;
+  --colour-txt-3: #000099;
+  --height-toppane: 20px ;
+  --widdth: 800px ;
+  background-color: #ffccff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Courier New", monospace;
+}
+body {
+  background-color: var(--colour-bgd-1);
+  font-size: 16px;
+  color: var(--colour-txt-1);
+  line-height: 1em;
+  width: var(--widdth);
+}
+h1,h2,h3{
+  color: var(--colour-txt-2);
+}
+a{
+  text-decoration-line: none;
+  color: var(--colour-txt-3);
+}
+a:hover{
+  color: var(--colour-txt-2);
+}
+.toppane{
+  position: fixed;
+  top: 0px;
+  width: var(--widdth);
+  height: var(--height-toppane);
+  background-color: var(--colour-bgd-2);
+  line-height: 1em;
+  a{
+    background-color: var(--colour-bgd-3);
+    color: var(--colour-txt-2);
+    margin-right: 10px;
+  }
+  a:hover{
+    color: var(--colour-txt-1);
+  }
+}
+  .bottompane{
+  width: var(--widdth);
+  background-color: var(--colour-bgd-2);
+  color: var(--colour-txt-2);
+  margin-right: 10px;
+  text-align: center;
+  padding-top: 20px;
+  a{color: var(--colour-txt-2);}
+}
+</style>
+</head>
+<body>
+<div class="toppane">
+<a href="page0">Main page [DOT] php</a>
+<a href="page1">Electrolysissy Water</a>
+<a href="page2">Atom Do What?</a>
+<a href="page4">Ur city goes pink</a>
+</div>
+<br> <!-- this is important for not having body inside the top pane -->
+
+<h3>The Power Plant Around the Fission</h3>
+<p>There exists vast amounts of energy that can be generated... <i>but how do you get that in electricity?</i></p>
+<p>on the previous webpage of this oh-so-terrible-website I confessed that the outstandingly uncommon substance by the name of 'water' is used as the coolant, alongside being the moderator. the energy produced by nuclear power ends up as heat which is removed from the nuclear-reactor by water. For a majority of nuclear power plants this is water kept liqiud under high pressure. Hence, these powerplants are called a 'pressurised water reactor (PWR)'. the heated water is circulated by pumps between the reactor vessel itself and a number of Steam Generators, forming the Primary Circuit.</p>
+<p>at the Steam Generators the water is passed throung lots of little pipes to maximise heat transfer. Some of the heat is given up by the coolant in the primary circuit to the water in the Secondry Circuit in the Steam Generators. the water of the Secondry Circuit is not at high pressure so boils. Steam then gets collected at the top of the steam generators where it leaves. the High pressure steam is used to drive the high-pressure turbine. the steam from the high pessure turbine is then fed into one of multiple low-pressure turbines. the turbines are used to spin a generator which generates electricity.</p>
+<Img src="PWR_PINK.jpg" width=800px>
+<p>The steam from the turbines is condenced in the condencer to water. the water is then returned to the Steam Generators through a series of two pumps. The condencer uses cold water, usually from the sea or lake, to cool down the steam of the secondary circuit. The now slightly warm water is either dumped back into the environment or into a cooling tower </p>
+
+
+<div class="bottompane">
+Diagram of PWR taken from the U.S.N.R.C.'s R304P, available at <br><a href="https://www.nrc.gov/docs/ML1122/ML11223A353.pdf">https://www.nrc.gov/docs/ML1122/ML11223A353.pdf</a>
+<br><br>
+website written, directed, and peer-reviewed by Me
+<br>
+<script>
+document.write("<a href=\"https://wikipedia.de\">Thank u for visiting my website :3</a>");
+//extremely base html ^^^^^^^     *dabs*
+</script>
+</div>
+</body>
+</html>
